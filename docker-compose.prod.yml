@@ -1,6 +1,7 @@
 # En el servidor: docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
 # Caddy pide el certificado HTTPS para DOMINIO y pasa todo al nginx del frontend.
-# DOMINIO_ANTIGUO redirige al nuevo dominio (ver Caddyfile).
+# DOMINIO_ANTIGUO redirige al nuevo dominio (ver Caddyfile). Al retirarlo (11/05/2027) hay que quitar a la vez
+# el bloque del Caddyfile, la línea DOMINIO_ANTIGUO de abajo y la variable del .env; si falta una, Caddy o compose no arrancan.
 
 # Los logs llevan IPs: como mucho 3 ficheros de 10 MB por contenedor, y el más viejo se sobrescribe.
 x-logs: &logs
