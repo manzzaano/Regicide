@@ -7,3 +7,8 @@
 	}
 	reverse_proxy frontend:80
 }
+
+# Dominio anterior: redirige al nuevo conservando la ruta. Borrar este bloque cuando caduque (11/05/2027).
+{$DOMINIO_ANTIGUO} {
+	redir https://{$DOMINIO}{uri} permanent
+}

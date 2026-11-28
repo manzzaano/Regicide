@@ -33,7 +33,7 @@ const es = {
   noOficial: 'Versión no oficial y sin ánimo de lucro. Regicide es un juego de Badgers From Mars, publicado en España por Devir, que no tiene relación con este sitio.',
   webOficial: 'Web oficial del juego',
   linkedin: 'Ismael en LinkedIn',
-  oficio: 'Full stack · leosoftware.dev',
+  oficio: 'Full stack · ismaelmanzano.com',
   otroIdioma: 'English',
 };
 const en: typeof es = {
@@ -64,7 +64,7 @@ const en: typeof es = {
   noOficial: 'Unofficial, non-profit version. Regicide is a game by Badgers From Mars, published in Spain by Devir, who are not affiliated with this site.',
   webOficial: 'Official game website',
   linkedin: 'Ismael on LinkedIn',
-  oficio: 'Full stack · leosoftware.dev',
+  oficio: 'Full stack · ismaelmanzano.com',
   otroIdioma: 'Español',
 };
 
@@ -129,7 +129,7 @@ const en: typeof es = {
           </span>
         </div>
         <footer class="firma">
-          <a class="autor" href="https://leosoftware.dev">
+          <a class="autor" href="https://ismaelmanzano.com">
             <span class="sello" aria-hidden="true">leo<span>/</span></span>
             <span class="quien">
               <span class="desarrollado-por">{{ t().desarrolladoPor }}</span>
