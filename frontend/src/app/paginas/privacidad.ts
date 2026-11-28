@@ -16,8 +16,8 @@ import { Menu } from '../menu';
 
         <h2>Responsable</h2>
         <p>
-          Ismael Manzano León. Correo: <a href="mailto:contact@leosoftware.dev">contact&#64;leosoftware.dev</a>. El aviso legal está en
-          <a href="https://leosoftware.dev/legal">leosoftware.dev/legal</a>.
+          Ismael Manzano León. Correo: <a href="mailto:contact@ismaelmanzano.com">contact&#64;ismaelmanzano.com</a>. El aviso legal está en
+          <a href="https://ismaelmanzano.com/legal">ismaelmanzano.com/legal</a>.
         </p>
 
         <h2>Qué datos se guardan</h2>
@@ -61,7 +61,7 @@ import { Menu } from '../menu';
         <h2>Tus derechos</h2>
         <p>
           Puedes pedir acceso, rectificación, supresión, oposición, limitación o portabilidad de tus datos escribiendo a
-          <a href="mailto:contact@leosoftware.dev">contact&#64;leosoftware.dev</a>. Si no te respondo bien, puedes reclamar ante la
+          <a href="mailto:contact@ismaelmanzano.com">contact&#64;ismaelmanzano.com</a>. Si no te respondo bien, puedes reclamar ante la
           <a href="https://www.aepd.es">Agencia Española de Protección de Datos</a>.
         </p>
       } @else {
@@ -71,8 +71,8 @@ import { Menu } from '../menu';
 
         <h2>Controller</h2>
         <p>
-          Ismael Manzano León. Email: <a href="mailto:contact@leosoftware.dev">contact&#64;leosoftware.dev</a>. The legal notice is at
-          <a href="https://leosoftware.dev/legal">leosoftware.dev/legal</a>.
+          Ismael Manzano León. Email: <a href="mailto:contact@ismaelmanzano.com">contact&#64;ismaelmanzano.com</a>. The legal notice is at
+          <a href="https://ismaelmanzano.com/legal">ismaelmanzano.com/legal</a>.
         </p>
 
         <h2>What data is kept</h2>
@@ -116,7 +116,7 @@ import { Menu } from '../menu';
         <h2>Your rights</h2>
         <p>
           You can request access, rectification, erasure, objection, restriction or portability of your data by writing to
-          <a href="mailto:contact@leosoftware.dev">contact&#64;leosoftware.dev</a>. If I do not answer properly, you can complain to
+          <a href="mailto:contact@ismaelmanzano.com">contact&#64;ismaelmanzano.com</a>. If I do not answer properly, you can complain to
           the <a href="https://www.aepd.es">Spanish Data Protection Agency (AEPD)</a>.
         </p>
       }

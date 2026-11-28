@@ -6,7 +6,7 @@
 ![Angular](https://img.shields.io/badge/Angular-22-DD0031?logo=angular&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18-4169E1?logo=postgresql&logoColor=white)
 
-El juego de cartas Regicide en modo solitario, en el navegador. Las reglas viven en un servidor Spring Boot, la partida va en tiempo real por WebSocket y la interfaz está hecha en Angular. Está en producción en **[regicide.leosoftware.dev](https://regicide.leosoftware.dev)**.
+El juego de cartas Regicide en modo solitario, en el navegador. Las reglas viven en un servidor Spring Boot, la partida va en tiempo real por WebSocket y la interfaz está hecha en Angular. Está en producción en **[regicide.ismaelmanzano.com](https://regicide.ismaelmanzano.com)**.
 
 ![Regicide](frontend/public/og.png)
 
@@ -25,7 +25,7 @@ Empezó como mi proyecto final de Programación en DAM, hecho en JavaFX en cuatr
 
 Hay que derrotar a 4 sotas (vida 20, ataque 10), 4 reinas (30, 15) y 4 reyes (40, 20). En cada turno atacas con una carta, con 2 a 4 del mismo número que sumen 10 como máximo, o con un as y otra carta. Cada palo tiene un poder: corazones recupera cartas del descarte, diamantes roba, picas baja el ataque del enemigo y tréboles dobla el daño; ninguno funciona contra un enemigo de su mismo palo. Si el enemigo sobrevive, te defiendes descartando cartas que sumen al menos su ataque. Ganas al caer el último rey y pierdes si no puedes atacar o cubrir un golpe.
 
-Las reglas completas, con ejemplos, están en la propia web: [regicide.leosoftware.dev/reglas](https://regicide.leosoftware.dev/reglas).
+Las reglas completas, con ejemplos, están en la propia web: [regicide.ismaelmanzano.com/reglas](https://regicide.ismaelmanzano.com/reglas).
 
 ## Cómo está hecho
 
@@ -142,4 +142,4 @@ Proyecto personal no oficial y sin ánimo de lucro. Regicide es un juego de [Bad
 
 ---
 
-Hecho por [Ismael Manzano León](https://leosoftware.dev) · [LinkedIn](https://www.linkedin.com/in/ismael-manzano-leon/)
+Hecho por [Ismael Manzano León](https://ismaelmanzano.com) · [LinkedIn](https://www.linkedin.com/in/ismael-manzano-leon/)
